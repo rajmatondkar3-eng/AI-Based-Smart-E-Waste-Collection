@@ -2,7 +2,7 @@
 
 An Agentic AI platform that automates the end-to-end e-waste lifecycle: classification, certified-recycler matching, collector routing, live tracking, impact analytics, and a hash-chained compliance ledger.
 
-**Prepared by:** Deep Vilas Malvankar
+**Prepared by:** Raj Shriram Matondkar 
 
 ---
 
